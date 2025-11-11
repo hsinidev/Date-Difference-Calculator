@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Instant Age & Date Difference Calculator | Time Between Dates</title>
+    <meta name="description" content="Effortlessly calculate the exact age or time duration between two dates with our free, intuitive Date Difference Calculator. Get an instant, detailed breakdown in years, months, weeks, and days. Perfect for project planning, historical research, or tracking important milestones.">
+    <meta name="keywords" content="date difference, age calculator, time between dates, date calculator, days between dates, calculate age, time duration, project timeline calculator, date to date calculator, birthday calculator, time since date">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @keyframes cosmic-bg-animation {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        .cosmic-background {
+            background: linear-gradient(270deg, #0f0c29, #302b63, #24243e, #1a2a6c, #b21f1f, #fdbb2d);
+            background-size: 1200% 1200%;
+            animation: cosmic-bg-animation 45s ease infinite;
+        }
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+    </style>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "url": "https://datedifferencecalculator.example.com/",
+          "name": "Date Difference Calculator",
+          "description": "A free online tool to calculate the exact time duration between two dates, providing results in years, months, days, and more.",
+          "publisher": {
+            "@type": "Organization",
+            "name": "HSINI MOHAMED Development",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://datedifferencecalculator.example.com/favicon.svg"
+            }
+          }
+        },
+        {
+          "@type": "WebApplication",
+          "name": "Date Difference & Age Calculator",
+          "url": "https://datedifferencecalculator.example.com/",
+          "applicationCategory": "UtilitiesApplication",
+          "operatingSystem": "All",
+          "description": "Calculate the duration between a start and end date with options to include the end date. The application provides a detailed breakdown of the total time.",
+          "featureList": [
+            "Calculate difference in Years, Months, Days",
+            "Calculate total days between dates",
+            "Calculate total weeks between dates",
+            "Calculate total hours between dates",
+            "Option to include the end date in the calculation",
+            "Responsive and mobile-friendly design"
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "Article",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://datedifferencecalculator.example.com/"
+          },
+          "headline": "Mastering Time: The Art and Science of Date Calculation",
+          "description": "An in-depth exploration of calendrical systems, the complexities of date arithmetic like leap years and variable month lengths, and the role of epoch time in programming.",
+          "author": {
+            "@type": "Person",
+            "name": "HSINI MOHAMED"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "HSINI MOHAMED Development",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://datedifferencecalculator.example.com/favicon.svg"
+            }
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How do I use the Date Difference Calculator?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Simply select a 'Start Date' and an 'End Date' using the calendar inputs. Then, click the 'Calculate Difference' button to see the result. You can also toggle the 'Include End Date' option to add an extra day to the calculation."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is this tool free to use?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, our Date Difference Calculator is completely free to use for any purpose, personal or professional."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How does the calculator handle leap years?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The calculation logic is built on pure JavaScript's native Date objects, which inherently and accurately account for leap years (like February 29th) when determining the time difference."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/"
+  }
+}
+</script>
+</head>
+<body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://datedifferencecalculator.example.com/sitemap.xml

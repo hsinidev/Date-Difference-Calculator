@@ -1,0 +1,5 @@
+{
+  "name": "Date Difference Calculator",
+  "description": "A modern, responsive React application to instantly calculate the elapsed time in years, months, weeks, and days between two user-selected dates. Features a cosmic theme and detailed time breakdown.",
+  "requestFramePermissions": []
+}
