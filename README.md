@@ -1,20 +1,22 @@
 <div align="center">
-# 🚀 Date Difference Calculator
-### *Modern, High-Performance JavaScript Solution & Developer Suite*
 
-<p align="center">
-  [![Architect](https://img.shields.io/badge/Architect-Hsini%20Mohamed-0055ff?style=for-the-badge&logo=github&logoColor=white)](https://hsini.dev)
-  [![Portfolio](https://img.shields.io/badge/Portfolio-hsini.dev-00c853?style=for-the-badge&logo=google-chrome&logoColor=white)](https://hsini.dev)
-  [![Language](https://img.shields.io/badge/Language-TypeScript-3178C6?style=for-the-badge)](https://github.com/hsinidev)
-  [![Framework](https://img.shields.io/badge/Framework-JavaScript-6366f1?style=for-the-badge)](https://github.com/hsinidev)
-  [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
-</p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=180&section=header&text=Date%20Difference%20Calculat&fontSize=42&fontColor=fff&animation=fadeIn&fontAlignY=38" width="100%" style="max-width: 100%; border-radius: 12px; margin-bottom: 20px;" alt="Date Difference Calculator Header Banner" />
 
-![Date Difference Calculator Screenshot](https://via.placeholder.com/800x500.png?text=App+Screenshot+Here)
+  <h1>🚀 Date Difference Calculator</h1>
+  <p><em>Modern, High-Performance JavaScript Solution & Developer Suite</em></p>
+
+  <p align="center">
+    <a href="https://hsini.dev"><img src="https://img.shields.io/badge/Architect-Hsini%20Mohamed-0055ff?style=for-the-badge&logo=github&logoColor=white" alt="Architect: Hsini Mohamed" /></a>
+    <a href="https://hsini.dev"><img src="https://img.shields.io/badge/Portfolio-hsini.dev-00c853?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio: hsini.dev" /></a>
+    <a href="https://github.com/hsinidev"><img src="https://img.shields.io/badge/Language-TypeScript-3178C6?style=for-the-badge" alt="Language: TypeScript" /></a>
+    <a href="https://github.com/hsinidev"><img src="https://img.shields.io/badge/Framework-JavaScript-6366f1?style=for-the-badge" alt="Framework: JavaScript" /></a>
+    <a href="https://github.com/hsinidev/Date-Difference-Calculator"><img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License: MIT" /></a>
+  </p>
 
 </div>
 
 ---
+
 ## 🌟 Executive Overview
 
 **Date Difference Calculator** is a production-grade **TypeScript** platform engineered for high reliability, clean architectural separation, and frictionless developer workflow.
@@ -27,6 +29,7 @@
 - **Production Ready**: Built-in error resilience, validation, and structured logging.
 
 ---
+
 ## 🏗️ Architecture & Technology Stack
 
 - **Primary Language**: `TypeScript`
@@ -34,90 +37,6 @@
 - **Design Pattern**: Modular Clean Architecture / Domain-Driven Design
 - **License**: MIT Open Source Attribution
 
-## 📖 Deep-Dive Technical Documentation
-
-# Instant Age & Date Difference Calculator
-
-A modern, responsive ReactJS application designed to instantly calculate the time elapsed between two dates. It provides a detailed breakdown in years, months, weeks, and days, all wrapped in a visually appealing, user-friendly cosmic-themed interface.
-
-**[➡️ Live Demo (placeholder)](https://your-live-demo-url.com)**
-
----
-
-![Date Difference Calculator Screenshot](https://via.placeholder.com/800x500.png?text=App+Screenshot+Here)
-
-## ✨ Key Features
-
-- **Intuitive Interface**: Clean and simple date pickers for selecting start and end dates.
-- **Comprehensive Results**:
-  - Main breakdown in **Years, Months, and Days**.
-  - Total elapsed time shown in **Total Days**, **Total Weeks**, and **Total Hours**.
-- **Calculation Flexibility**: A simple toggle to "Include End Date" for inclusive date range calculations (e.g., counting both the start and end day).
-- **Blazing Fast**: All calculations are handled instantly on the client-side using native JavaScript `Date` objects for maximum speed and reliability. No external APIs needed.
-- **Stunning Visuals**: An animated, multi-colored galaxy background provides a unique and comfortable user experience.
-- **Fully Responsive**: Adapts seamlessly to all devices, from mobile phones to desktops.
-- **Powerful SEO**: Built from the ground up for high visibility on search engines, featuring a comprehensive SEO article, full JSON-LD schema, a sitemap, and a `robots.txt` file.
-
-## 🚀 Technology Stack
-
-- **Framework**: [React 18](https://reactjs.org/) (using modern `createRoot` API)
-- **Language**: [TypeScript](https://www.typescriptlang.org/)
-- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
-- **Date Logic**: Pure, native JavaScript `Date` object (no external libraries)
-- **Deployment**: Can be deployed as a static site on any modern host (Vercel, Netlify, GitHub Pages).
-
-## 🛠️ Installation & Setup
-
-Follow these steps to get a local copy of the project up and running.
-
-### Prerequisites
-
-- Node.js (v16 or later recommended)
-- `npm` or `yarn` package manager
-
-### Steps
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/your-repo/date-difference-calculator.git
-   cd date-difference-calculator
-   ```
-
-2. **Install dependencies:**
-   ```bash
-   npm install
-   ```
-   or
-   ```bash
-   yarn install
-   ```
-
-3. **Run the development server:**
-   ```bash
-   npm start
-   ```
-   or
-   ```bash
-   yarn start
-   ```
-   The application will open automatically in your browser at `http://localhost:3000`.
-
-## 📈 SEO & Performance
-
-This project was built with a strong focus on Search Engine Optimization and user experience.
-
-- **Client-Side Rendering**: As a React SPA, the app is fast and interactive after the initial load.
-- **Rich Metadata**: The `index.html` file is populated with a descriptive title, meta description, keywords, and a complete JSON-LD schema graph (including `WebSite`, `WebApplication`, `Article`, and `FAQPage`) to give search engines rich context about the page.
-- **Crawlability**: A `sitemap.xml` and `robots.txt` are provided to ensure proper indexing by search engine crawlers.
-
-
-
----
-
-*This project was lovingly crafted by **HSINI MOHAMED**.*
-*Find more of my work at [doodax.com](https://doodax.com) or connect via [hsini.web@gmail.com](mailto:hsini.web@gmail.com).*
-
----
 ## 🚀 Quick Start & Installation
 
 ### 1. Clone the Repository
